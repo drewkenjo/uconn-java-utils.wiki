@@ -3,7 +3,7 @@
 1. Place the code below in `Sugar.groovy` file and place in the directory `my`: `my/Sugar.groovy`
 2. Compile the classes: `groovyc -d classes my/Sugar.groovy`
 3. Make jar file: `jar cvf sugar.jar -C classes .`
-4. Place jar file in groovy's default lib location, e.g. `$HOME/.groovy/lib`
+4. Place jar file `sugar.jar` in groovy's default lib location, e.g. `$HOME/.groovy/lib`
 
 ```
 package my
