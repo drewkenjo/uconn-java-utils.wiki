@@ -11,11 +11,13 @@
 ```
     auto lnorm = vqq.Vect().Cross(beam.Vect());
     auto hnorm = pro.Vect().Cross(vqq.Vect());
-    double phistar = lnorm.Dot(pro.Vect()) > 0 ? 360 - lnorm.Angle(hnorm)*TMath::RadToDeg() : lnorm.Angle(hnorm)*TMath::RadToDeg();
+    double phistar = lnorm.Angle(hnorm)*TMath::RadToDeg();
+    if( lnorm.Dot(pro.Vect()) > 0 ) phistar = 360 - phistar;
 ```
 * using meson
 ```
     auto lnorm = vqq.Vect().Cross(beam.Vect());
     auto hnorm = vqq.Vect().Cross(gg.Vect());
-    double phistar = lnorm.Dot(pro.Vect()) > 0 ? 360 - lnorm.Angle(hnorm)*TMath::RadToDeg() : lnorm.Angle(hnorm)*TMath::RadToDeg();
+    double phistar = lnorm.Angle(hnorm)*TMath::RadToDeg();
+    if( lnorm.Dot(pro.Vect()) > 0 ) phistar = 360 - phistar;
 ```
