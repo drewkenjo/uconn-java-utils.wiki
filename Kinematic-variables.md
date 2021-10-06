@@ -19,5 +19,5 @@
     auto lnorm = vqq.Vect().Cross(beam.Vect());
     auto hnorm = vqq.Vect().Cross(gg.Vect());
     double phistar = lnorm.Angle(hnorm)*TMath::RadToDeg();
-    if( lnorm.Dot(pro.Vect()) > 0 ) phistar = 360 - phistar;
+    if( lnorm.Dot(gg.Vect()) < 0 ) phistar = 360 - phistar;
 ```
