@@ -1,6 +1,6 @@
 ## Produce custom train for exclusive channel
 * output: HIPO format with reconstruction schema (all information persists, irrelevant events are dropped)
-* x6 factor reduction compared to nSidis
+* x6 factor data reduction compared to nSidis
 * production: 1 day maybe few, depending on farm - one in a lifetime process
 
 ## Produce ROOT files from custom train
