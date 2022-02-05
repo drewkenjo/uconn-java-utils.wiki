@@ -1,15 +1,21 @@
 ## Produce custom train for exclusive channel
-* output: HIPO format with reconstruction schema (all information persists, irrelevant events are dropped)
+* output: HIPO format with all banks per event but only events with two pions are saved
 * x6 factor data reduction compared to nSidis
-* production: 1 day maybe few, depending on farm - one in a lifetime process
+  * fall 2018 inbending: custom train (215 Gb) vs nSidis (1.2 Tb)
+* frequency: once or twice
+* production: 1 day maybe few, depending on farm
+  * 02/04/2022 run: 6 mins
+* groovy script for (e,pi<sup>+</sup>,pi<sup>-</sup>,X) events: [gist](https://gist.github.com/drewkenjo/33b535e7750554bac284391c1537bb6e)
 
 ## Produce ROOT files from custom train
 * output: ROOT files with only relevant information
-* production: more often procedure, several times process, still very rare, 1 day maybe even less
-* bottleneck: reading 1Tb of 2018 custom train inbending data
+* data reduction:
+  * fall 2018 inbending: ROOT files (Gb) vs custom train (215 Gb) vs nSidis (1.2 Tb)
+* frequency: occasionally at the beginning of the analysis, infrequently at the end
+* production: 1 day maybe less
+* example of groovy script:
 
 ## Analysis of ROOT files:
 * Jupyter@jlab, laptop, desktop, ifarm
 * time to process: minutes/hours
-* ROOT file collection (only FD), ROOT file collection (CD+FD)
 
