@@ -23,7 +23,7 @@
     ```
 * submit 174 slurm jobs (one for each of the data files from directory in sbatch script):
   ```
-  sbatch -a 1-174 lvl1_epimpip.sbatch
+  sbatch -a 0-173 lvl1_epimpip.sbatch
   ```
 
 
