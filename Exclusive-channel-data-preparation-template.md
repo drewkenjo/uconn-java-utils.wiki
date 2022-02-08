@@ -50,7 +50,7 @@
     ```
 
 
-## Analysis of ROOT files:
+## Analysis of ROOT files
 * Jupyter@jlab, laptop, desktop, ifarm
 * time to process: minutes/hours
 
