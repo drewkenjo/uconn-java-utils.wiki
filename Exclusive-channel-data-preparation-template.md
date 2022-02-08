@@ -34,7 +34,21 @@
   * fall 2018 inbending: ROOT files (621 Mb) vs custom train (215 Gb) vs nSidis (1.2 Tb)
 * frequency: occasionally at the beginning of the analysis, infrequently at the end
 * production timeframe: few hours
-* example of groovy script:
+* locations:
+  * `/work/clas12/kenjo/trains/root/eFPimFPip`
+    ```
+    only 1 electron (RGA cuts)
+    only 1 Forward pi+ (RGA cuts)
+    only 1 Forward pi- (RGA cuts)
+    ```
+  * `/work/clas12/kenjo/trains/root/eFPimFPipP`
+    ```
+    only 1 electron (RGA cuts)
+    only 1 Forward pi+ (RGA cuts)
+    only 1 Forward pi- (RGA cuts)
+    only 1 proton (RGA cuts): FORWARD and CENTRAL
+    ```
+
 
 ## Analysis of ROOT files:
 * Jupyter@jlab, laptop, desktop, ifarm
