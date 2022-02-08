@@ -48,6 +48,20 @@
     only 1 Forward pi- (RGA cuts)
     only 1 proton (RGA cuts): FORWARD and CENTRAL
     ```
+  * `/work/clas12/kenjo/trains/root/eFKpPimP`
+    ```
+    only 1 electron (RGA cuts)
+    only 1 Forward K+ (RGA-ish cuts)
+    only 1 pi- (RGA cuts): FORWARD and CENTRAL
+    only 1 proton (RGA cuts): FORWARD and CENTRAL
+    ```
+  * `/work/clas12/kenjo/trains/root/eFKpKmP`
+    ```
+    only 1 electron (RGA cuts)
+    only 1 Forward K+ (RGA-ish cuts)
+    only 1 K- (RGA-ish cuts): FORWARD and CENTRAL
+    only 1 proton (RGA cuts): FORWARD and CENTRAL
+    ```
 
 
 ## Analysis of ROOT files
